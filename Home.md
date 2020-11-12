@@ -3,4 +3,4 @@ Welcome to the L2C_AttBot2 wiki!
 This is the repo for:
 Low level controller for AttBot2
 
-https://user-images.githubusercontent.com/17289954/98923515-0924b780-24d4-11eb-8d62-ef4f5914992b.png
+![AttBot 2.0](https://user-images.githubusercontent.com/17289954/98923515-0924b780-24d4-11eb-8d62-ef4f5914992b.png)
